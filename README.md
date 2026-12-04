@@ -19,13 +19,13 @@ multi-line
 piece of code
 ```
 ---
-*italic*
-_italic_
-**bold**
-__bold__
-***italic and bold***
-*__italic and bold__*
-<ins>underlined<ins>
-~~strike through~~
+*italic*\
+_italic_\
+**bold**\
+__bold__\
+***italic and bold***\
+*__italic and bold__*\
+<ins>underlined<ins>\
+~~strike through~~\
 ---
 [This is google](https://www.google.com)
